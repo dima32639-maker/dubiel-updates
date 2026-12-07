@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
-  "apkUrl": "https://github.com/dima32639-maker/dubiel-updates/releases/download/v0.20/app-debug.apk",
-  "sha256": "d21fb42201c5e0234958ef1ae58ea2dd8a9c7aedccee8e1562ccbb5520a1ffcb",
+  "versionCode": 21,
+  "versionName": "0.21",
+  "apkUrl": "https://github.com/dima32639-maker/dubiel-updates/releases/download/v0.21/app-debug.apk",
+  "sha256": "459b3f18fe6e49088ef091df3f9ea4a0286705f351100ff7ea3201d7cc798f93",
   "message": "Aktualizacja aplikacji DUBIEL",
   "required": false
 }
